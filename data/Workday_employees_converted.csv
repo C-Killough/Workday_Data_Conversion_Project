@@ -1,0 +1,6 @@
+"employee_id","full_name","birthdate","status","department"
+"001","Sam Walters","1991-01-02","Active","Human Resources"
+"002","Kell Thompson","1989-03-15","Inactive","Accounting"
+"003","Dan Miller","1990-07-22","Active","Engineering"
+"004","Alex Johnson","1987-12-05","Active","Human Resources"
+"005","Marie Neill","1988-11-17","Inactive","Marketing"
