@@ -25,7 +25,6 @@ Simulates an ERP → Workday employee data conversion. Demonstrates ETL-style tr
 - SQL scripts: `/sql/*.sql`
 - Sample data CSV: `/data/legacy_employees.csv`
 - Final CSV output: `/data/workday_employees_converted.csv`
-- Screenshots: `/screenshots/`
 
 ## Why this matters for Workday
 Workday conversions require careful mapping, data validation, and standardized formats before loading. This project demonstrates those core skills.
