@@ -5,7 +5,7 @@ Simulates an ERP → Workday employee data conversion. Demonstrates ETL-style tr
 
 ## Tools
 - PostgreSQL
-- psql / DBeaver
+- PGAdmin4
 - GitHub (this repo)
 
 ## How to run
